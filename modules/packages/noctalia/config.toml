@@ -1,0 +1,103 @@
+config_version = 1
+
+
+[bar.default]
+postion = "top"
+enabled = true
+center = [ "clock" ]
+end = [ "media", "spacer", "tray", "spacer", "control-center", "spacer", "session" ]
+font_family = "JetBrainsMono NF"
+start = [ "workspaces", "spacer", "active_window" ]
+
+thickness = 38
+background_opacity = 0.5
+border = "outline"
+border_width = 1.5
+shadow = true
+contact_shadow = false
+panel_overlap = 1
+radius = 0
+radius_top_left = 0
+radius_top_right = 0
+radius_bottom_left = 0
+radius_bottom_right = 0
+concave_edge_corners = false
+margin_ends = 0
+margin_edge = 0
+margin_opposite_edge = 0
+padding = 14
+widget_spacing = 6
+hover_highlight = true
+scale = 1.0
+font_weight = 500
+font_scale = 1.0
+
+capsule = false
+
+
+[desktop_widgets]
+enabled = false
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@DP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 961.0
+    output = "DP-1"
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        input_opacity = 1.0
+        input_radius = 6.0
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+
+[shell]
+font_family = "JetBrainsMono NF"
+niri_overview_type_to_launch_enabled = true
+
+    [shell.panel]
+    transparency_mode = "soft"
+
+[theme]
+mode= "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
+pure_black_dark = "false"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "kitty", "niri" ]
+    community_ids = [ "papirus-icons", "spicetify", "fastfetch",
+                      "neovim", "steam", "tauon", "yazi", "zen-browser" ]
+
+[wallpaper.default]
+path = "/home/jonf/nixos/assets/cascades.jpg"
+
+[wallpaper.last]
+path = "/home/jonf/nixos/assets/cascades.jpg"
+
+[wallpaper.monitors.DP-1]
+path = "/home/jonf/nixos/assets/cascades.jpg"
+
+[widget.media]
+hide_when_no_media = true
+
+[theme.templates.user.nvim_base16]
+input_path = "~/.config/nvim/lua/matugen-template.lua"
+output_path = "~/.local/state/nvim/matugen.lua"
+post_hook = "pkill -SIGUSR1 nvim"
