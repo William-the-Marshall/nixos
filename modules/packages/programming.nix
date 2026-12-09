@@ -3,7 +3,6 @@
 
     environment.systemPackages = with pkgs; [
       gcc
-      pcmanfm
       shared-mime-info
       lxmenu-data
       gnumake
