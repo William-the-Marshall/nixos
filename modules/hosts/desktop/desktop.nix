@@ -32,7 +32,6 @@
       noctalia
 
       # userland etc.
-      gaming
       music
       zen
       networking

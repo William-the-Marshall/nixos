@@ -70,6 +70,7 @@
       shellAliases = {
         ll = "ls -la";
         nrs = "sudo nixos-rebuild switch --flake '.#desktop'";
+        start = "niri-session";
         clean = "sudo nix-collect-garbage";
         };
 
